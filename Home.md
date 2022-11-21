@@ -1,1 +1,1 @@
-Welcome to the UMABot-ng wiki!
+¡Bienvenido a la wiki de UMABot-ng!
